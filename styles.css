@@ -803,6 +803,93 @@ p {
   overflow-wrap: anywhere;
 }
 
+.office-section {
+  padding-block: clamp(72px, 9vw, 124px);
+  color: var(--white);
+  background: var(--charcoal-dark);
+}
+
+.office-inner {
+  display: grid;
+  gap: clamp(32px, 6vw, 88px);
+}
+
+.office-heading {
+  padding-left: clamp(20px, 3vw, 36px);
+  border-left: 8px solid var(--orange);
+}
+
+.office-heading h2 {
+  max-width: 13ch;
+  margin: 0;
+  font-size: clamp(44px, 7.5vw, 82px);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.office-details {
+  display: grid;
+  gap: 14px;
+}
+
+.office-link {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 22px);
+  min-height: 92px;
+  padding: clamp(20px, 2.5vw, 30px);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: var(--radius-md);
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.055);
+  text-decoration: none;
+  transition: background 200ms ease, border-color 200ms ease;
+}
+
+.office-link svg {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  color: var(--orange);
+}
+
+.office-link-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: clamp(20px, 2.4vw, 29px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.office-link-note {
+  display: block;
+  margin-top: 8px;
+  color: var(--light-gray);
+  font-size: clamp(15px, 1.5vw, 17px);
+  font-weight: 500;
+}
+
+.office-link-arrow {
+  flex: 0 0 auto;
+  color: var(--orange);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+@media (min-width: 900px) {
+  .office-inner {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: center;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .office-link:hover {
+    border-color: var(--orange);
+    background: rgba(255, 255, 255, 0.12);
+  }
+}
+
 .donation-section {
   position: relative;
   isolation: isolate;
